@@ -17,7 +17,7 @@ Prueba técnica desarrollada para la postulación al cargo de Desarrollador Fron
 
 1.  Clonar el repositorio:
     ```bash
-    git clone [https://github.com/ALdoMartineCh16/efact-technical-test.git](https://github.com/ALdoMartineCh16/efact-technical-test.git)
+    git clone https://github.com/ALdoMartineCh16/efact-technical-test.git
     ```
 2.  Instalar dependencias:
     ```bash
