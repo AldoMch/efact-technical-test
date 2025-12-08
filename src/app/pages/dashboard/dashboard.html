@@ -1,0 +1,67 @@
+<div class="main-wrapper">
+
+    <div class="top-bar">
+        <div class="top-content">
+            <span>¿Necesita ayuda?</span>
+            <i class="icon-help">🏠</i> <i class="icon-user">👤</i>
+        </div>
+    </div>
+
+    <header class="main-header">
+
+        <div class="logo-area">
+            <img src="/logoEfact.png" alt="Efact Web" class="header-logo">
+        </div>
+
+        <nav class="main-nav">
+            <a href="javascript:void(0);">Crear Comprobante</a>
+            <a href="javascript:void(0);">Comprobantes Enviados</a>
+            <a href="javascript:void(0);">Reportes</a>
+            <a href="javascript:void(0);">Items</a>
+            <a href="javascript:void(0);">Cobranzas</a>
+            <a href="javascript:void(0);" (click)="logout()">Salir</a>
+        </nav>
+
+        <div class="user-area">
+            <span class="user-name">CRISTIAN BRAN</span>
+        </div>
+    </header>
+
+    <div class="content-body">
+        <div class="document-card">
+
+            <div class="card-header-row">
+                <div class="tabs-left">
+                    <button class="tab-item active">Documento</button>
+                    <button class="tab-item">Crear</button>
+                    <button class="tab-item">Convertir a Factura</button>
+                </div>
+
+                <div class="actions-right">
+                    <span class="label-descargar">Descargar:</span>
+                    <button class="btn-chip pdf" [class.active]="currentView === 'pdf'" (click)="loadPdf()">PDF</button>
+                    <button class="btn-chip xml" [class.active]="currentView === 'xml'" (click)="loadXml()">XML</button>
+                    <button class="btn-chip cdr" [class.active]="currentView === 'cdr'" (click)="loadCdr()">CDR</button>
+                </div>
+            </div>
+
+            <div class="viewer-container">
+
+                <div *ngIf="isLoading" class="loading-state">
+                    <div class="spinner"></div>
+                    <p>Cargando documento...</p>
+                </div>
+
+                <div *ngIf="!isLoading && currentView === 'pdf'" class="view-pdf">
+                    <iframe *ngIf="pdfUrl" [src]="pdfUrl"></iframe>
+                </div>
+
+                <div *ngIf="!isLoading && (currentView === 'xml' || currentView === 'cdr')" class="view-code">
+                    <pre>{{ currentView === 'xml' ? xmlContent : cdrContent }}</pre>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</div>

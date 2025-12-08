@@ -1,59 +1,37 @@
-# EfactTechnicalTest
+# Efact Technical Test - Frontend Angular
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.0.2.
+Prueba técnica desarrollada para la postulación al cargo de Desarrollador Frontend. La aplicación permite la autenticación de usuarios y la visualización de comprobantes electrónicos (PDF, XML, CDR).
 
-## Development server
+## 🚀 Tecnologías
+* **Framework:** Angular 17+ (Standalone Components)
+* **Estilos:** SCSS (Diseño Pixel-Perfect basado en referencia)
+* **Control de Versiones:** Git
 
-To start a local development server, run:
+## ⚙️ Características Implementadas
+* ✅ **Login OAuth 2.0:** Manejo de tokens y gestión de errores 401.
+* ✅ **Interceptor HTTP:** Inyección automática de Token y manejo de headers.
+* ✅ **Visor de Documentos:** Visualización de PDF sin desbordes y descarga de formatos.
+* ✅ **UX/UI:** Réplica exacta del diseño proporcionado, feedback visual de carga y validaciones.
 
-```bash
-ng serve
-```
+## 🛠️ Instalación y Ejecución
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+1.  Clonar el repositorio:
+    ```bash
+    git clone [https://github.com/ALdoMartineCh16/efact-technical-test.git](https://github.com/ALdoMartineCh16/efact-technical-test.git)
+    ```
+2.  Instalar dependencias:
+    ```bash
+    npm install
+    ```
+3.  Ejecutar servidor de desarrollo (incluye configuración de Proxy):
+    ```bash
+    ng serve
+    ```
+4.  Abrir en navegador: `http://localhost:4200`
 
-## Code scaffolding
+## 🔐 Credenciales de Prueba
+* **Usuario:** `20111193035`
+* **Contraseña:** (La proporcionada en el PDF)
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+---
+Desarrollado por Aldo Raul Martinez Choque
